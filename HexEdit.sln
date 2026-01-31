@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HexEdit", "HexEdit.csproj", "{DC863C34-5CE0-7B7E-6E02-04C2CF05DD6D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DC863C34-5CE0-7B7E-6E02-04C2CF05DD6D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DC863C34-5CE0-7B7E-6E02-04C2CF05DD6D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DC863C34-5CE0-7B7E-6E02-04C2CF05DD6D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DC863C34-5CE0-7B7E-6E02-04C2CF05DD6D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C5971E39-4E55-4874-83E3-0FCDC9417961}
+	EndGlobalSection
+EndGlobal
