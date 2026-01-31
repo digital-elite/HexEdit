@@ -75,7 +75,7 @@ HexEdit follows the MVVM pattern:
 - **ViewModel**: `MainViewModel` handles application state and commands
 - **View**: `MainWindow` and `HexViewer` control define the UI
 
-For detailed architecture documentation, see [CLAUDE.md](CLAUDE.md).
+For detailed architecture documentation, see [Architecture.md](Architecture.md).
 
 ## Current Limitations
 
@@ -136,7 +136,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## Author
 
-[Leon Smit]
+Leon Smit
 
 ## Acknowledgments
 

@@ -69,6 +69,7 @@ $RECYCLE.BIN/
 *.sln.iml
 
 # User-specific files
+.claude/*
 *.rsuser
 *.suo
 *.user
